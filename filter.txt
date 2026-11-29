@@ -95,6 +95,7 @@ battlepage.com##div[style$="min-height:200px;"]
 bbs.ruliweb.com##div.clear:has([style*='overflow-x'])
 bbs.ruliweb.com##tr:has(.nick[style^='display: inline-block'])
 biz.chosun.com##aside > div.flex-chain-wrapper:has(> section > div > .raw-html > iframe[width="300"])
+biz.chosun.com##section.article-body > div[style^="height:"]:has(> iframe)
 boannews.com##.view-top-banner
 boardlife.co.kr##a.detail-promo[rel*="sponsored"]
 boardlife.co.kr##div.sponsor-banner-wrap
