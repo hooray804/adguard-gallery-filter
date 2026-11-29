@@ -60,8 +60,6 @@ wowtv.co.kr,cafe.naver.com##[class*='Banner']
 !
 3rd.supply##.h-hori-ad
 3rd.supply##.text-center:has(sp-common-adsense)
-[$domain=/^darkg[a-z0-9]*\.com/]###side-popup, #posterWrap, a[class*="banner"]
-[$domain=/^darkg[a-z0-9]*\.com/]##+js(nano-stb, tick, 1000)
 [$domain=/^fxfx[0-9]*\.com/]##.top-banner
 [$domain=/^hoohootv[0-9]*\.[a-z]{2,}/]###img_row_container
 [$domain=/^mingky[0-9]*\.com/]##a.grid-asset[target="_blank"]:has(> img[alt])
@@ -334,6 +332,7 @@ yozm.wishket.com##[data-testid^="advertisement-"]
 ||adraction.co.kr^
 ||api.craken.co.kr^
 ||api.hobos.studio/v1/ads$domain=xn--v69ak0xskm.com
+||api.ydydapi*.com/embed/play-ads
 ||asked-front.pages.dev/kakaoad
 ||boardlife.co.kr/js/ad
 ||bokuennews.com/data/banner
