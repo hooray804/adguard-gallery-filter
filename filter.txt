@@ -296,7 +296,7 @@ teamblind.com##div.comment_area.wrap-comment[style='cursor: pointer;']
 teamblind.com##ul.tag-actions
 terms.naver.com##div.ad-banner-area
 tiendeo.co.kr##section.justify-center:has([id^="div-gpt-ad-web"])
-toonkor.net##[target="_blank"]:has(img[src^="/bann"]), div.bn, div.main_top_bann
+toonkor.net###nad, .bn.bnt
 tplusmobile.com##div.login-wrap button[onclick*="https://sepay.org"]
 tvseoul.kr##div[style*="width:360px"][style*="height:300px"]
 umrb.co.kr##ul.main_slider_area
@@ -415,6 +415,7 @@ avsee.is##+js(json-prune, adsEnabled, adsEnabled)
 cola16.app##+js(acis, decodeURIComponent, ABCDEFGHIJKLMNOPQRSTUVWXYZ)
 damoang.net##+js(nostif, bait_hidden)
 gall.dcinside.com###gaejukimg
+k-hentai.org#%#//scriptlet('trusted-set-local-storage-item', 'antiAdBlockerTime', '$now$')
 koreatimes.com##+js(set, _adBlockAlertShown, true)
 litomi.cc#%#(()=>{"use strict";let t=1;const e=new Map,n=new WeakSet;window.__REACT_DEVTOOLS_GLOBAL_HOOK__={supportsFiber:!0,renderers:e,inject:n=>{const o=t++;return e.set(o,n),o},onCommitFiberRoot:(t,e)=>{const o=t=>{if(!t)return;const e=t.memoizedProps;if(e&&!n.has(t)){if("function"==typeof e.onAdClick){n.add(t);try{e.onAdClick()}catch(t){}}if("function"==typeof e.onResult){n.add(t);try{e.onResult({success:!0,earned:10})}catch(t){}}}o(t.child),o(t.sibling)};e&&e.current&&o(e.current)},onCommitFiberUnmount:()=>{},onPostCommitFiberRoot:()=>{}}})();
 m.dcinside.com###moveOverlay
@@ -473,8 +474,8 @@ $@$link[rel="manifest"]
 @@||dcinside.com^$stealth=dpi|push
 @@||deobseog.com^$stealth=push
 @@||donga.com^$stealth=dpi
-@@||eden-chat.com^$stealth=push
 @@||facebook.com^$stealth=push
+@@||fanbinit.us^$stealth=dpi
 @@||finnq.com^$stealth=dpi
 @@||giggleus.com^$stealth=dpi
 @@||google*.$stealth=dpi|push
@@ -497,7 +498,6 @@ $@$link[rel="manifest"]
 @@||live.com^$stealth=dpi
 @@||log1.toup.net^$app=com.nhn.android.search
 @@||lott*.$stealth=dpi
-@@||m.$stealth=dpi
 @@||miraeasset*.com^$stealth=dpi
 @@||mobis.com^$stealth=dpi
 @@||monimo.com^$stealth=dpi
