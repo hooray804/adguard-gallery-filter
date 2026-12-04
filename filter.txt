@@ -103,9 +103,6 @@ cpsp.kr##div[style="min-height: 280px;"]:has(> ins.adsbygoogle)
 crepe.cm##section.mx-auto.block:has(> a[href="https://takemm.com/?utm_source=web&utm_medium=display&utm_campaign=crepe_main"])
 cultureland.co.kr##.ad-login
 dailypharm.com##a:has(> [src*="vodcdn.dailypharm.com/new_dailypharm/banners"])
-dak.gg###venatus-container-top
-dak.gg##.ad[id="mobile-takeover"]
-dak.gg##.normalAd-wrapper
 damoang.net##.dm-ad-row
 damoang.net##.dm-card:has(> ad-slot-empty)
 daum.net##[data-slot-type="AD_BRANDING_STATION"]
@@ -262,7 +259,6 @@ postype.com##div.MuiBox-root:has(> [data-sentry-component="RecommendFeedGoogleAd
 postype.com##div[data-sentry-component="FeedGoogleAd"]
 pping.kr##div.curation_box > div.adv
 pping.kr##div:has(> iframe[src^="https://ad.pping.kr/"]:only-child)
-ppomppu.co.kr##.bottom > div[style]
 ppomppu.co.kr##.js-main-bbs-list-ad
 ppomppu.co.kr##tr[id*="_list_ad_"]
 ppomppu.co.kr$$tr:has-text(AD)
@@ -445,6 +441,7 @@ $@$link[rel="manifest"]
 @@/^https?:\/\/(?:[a-z]+\.)*[a-z]*(?:bank|stock|invest|coin|pay|mobile|card|post|logi|financ)[a-z]*(?:\.[a-z]+)+(?:[\/?#]|$)/$stealth=dpi
 @@/^https?:\/\/(?:[a-z]+\.)*[a-z]*(?:hyu|ung|account|udi|busan|convert|tool|auth|login|screen)[a-z]*(?:\.[a-z]+)+(?:[\/?#]|$)/$stealth=dpi
 @@/^https?:\/\/(?:[a-z]+\.)*[a-z]*(?:market|mart|han|insure|direct|soft|point|cash|time|muk)[a-z]*(?:\.[a-z]+)+(?:[\/?#]|$)/$stealth=dpi
+@@/^https?:\/\/(?:[a-z]+\.)*[a-z]*(?:nuri|form)[a-z]*(?:\.[a-z]+)+(?:[\/?#]|$)/$stealth=dpi
 @@/^https?:\/\/(?:[a-z]+\.)*[a-z]*(?:pdf|phone|info|tech|monitor|office|text|style|issue|president)[a-z]*(?:\.[a-z]+)+(?:[\/?#]|$)/$stealth=dpi
 @@/^https?:\/\/(?:[a-z]+\.)*[a-z]*(?:savings|cruit|event|talent|energy|test|check|scan|jeju)[a-z]*(?:\.[a-z]+)+(?:[\/?#]|$)/$stealth=dpi
 @@/^https?:\/\/(?:[a-z]+\.)*[a-z]*(?:smart|vertif|cloud|remote|motor|mobility|think|fine|here)[a-z]*(?:\.[a-z]+)+(?:[\/?#]|$)/$stealth=dpi
