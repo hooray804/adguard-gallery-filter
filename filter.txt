@@ -409,7 +409,7 @@ gmarket.co.kr##+js(set, mouseRightButtonDisabled, noopFunc)
 aagag.com#$#.la { position: absolute !important; left: -3000px !important; width: 60px !important; height: 20px !important; }
 avsee.is##+js(json-prune, adsEnabled, adsEnabled)
 cola16.app##+js(acis, decodeURIComponent, ABCDEFGHIJKLMNOPQRSTUVWXYZ)
-damoang.net##+js(nostif, bait_hidden)
+! damoang.net##+js(nostif, bait_hidden)
 gall.dcinside.com###gaejukimg
 k-hentai.org#%#//scriptlet('trusted-set-local-storage-item', 'antiAdBlockerTime', '$now$')
 koreatimes.com##+js(set, _adBlockAlertShown, true)
@@ -450,7 +450,6 @@ $@$link[rel="manifest"]
 @@/^https?:\/\/(?:[a-z]+\.)*ssg[a-z]*\.com(?:[\/?#]|$)/$stealth=dpi
 @@/^https?:\/\/([a-z0-9-]+\.)*(inicis|kginicis|kcp|nicepay|nicepayments|tosspayments|toss|kakaopay|payco|danal|danalpay|mobilians|settlebank|hectofinancial|smartropay|eximbay|samsungpay|iamport|portone|niceid|checkplus|kmcert|mobile-ok|siren24|koscom|kftc|signgate|yessign|kisa|tsign|dcert|crosscert|cert|paypal|stripe|adyen|braintreegateway|checkout|squareup|klarna|alipay|alipayplus|unionpay|unionpayintl|visa|mastercard|jcb|cardinalcommerce|paddle)\.(com|net|io|co|kr|co\.kr|or\.kr|im|co\.jp)(:\d+)?(\/|\?|#|$)/$stealth=dpi
 @@||192.168.$stealth=dpi
-@@||a*.smlog.co.kr^$app=com.nhn.android.search
 @@||ad-creative.pstatic.net^$app=com.nhn.android.search
 @@||ad-img.gmarket.com^$image,domain=m.gmarket.co.kr|auction.co.kr|www.gmarket.co.kr
 @@||ad.co.kr^$ghide
@@ -513,6 +512,7 @@ $@$link[rel="manifest"]
 @@||shopping.naver.com^$stealth
 @@||slrclub.com/rss/today_photo.slr
 @@||smartstore.naver.com^$stealth
+@@||smlog.co.kr^$app=com.nhn.android.search
 @@||sofrano.com^$stealth=dpi
 @@||sooplive.com^$stealth=dpi|push
 @@||termeden.com^$stealth=dpi
