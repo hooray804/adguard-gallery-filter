@@ -495,6 +495,7 @@ $@$link[rel="manifest"]
 @@||mobis.com^$stealth=dpi
 @@||monimo.com^$stealth=dpi
 @@||ms*.$stealth=dpi
+@@||ms^$stealth=dpi
 @@||my*.$stealth=dpi
 @@||naver.com^$stealth=push
 @@||nc.com^$stealth=dpi
