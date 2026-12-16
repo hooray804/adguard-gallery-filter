@@ -19,9 +19,7 @@
 
 ## 설치하기
 
-### 광고 차단 필터
-
-* **AdGuard/uBlock용 필터**
+* **AdGuard/uBlock용 광고 차단 필터**
 ```
 https://cdn.jsdelivr.net/gh/hooray804/adguard-gallery-filter@main/filter.txt
 ```
@@ -30,16 +28,6 @@ https://cdn.jsdelivr.net/gh/hooray804/adguard-gallery-filter@main/filter.txt
 ```
 https://cdn.jsdelivr.net/gh/hooray804/adguard-gallery-filter@main/DNS.txt
 ```
-
-### 유저스크립트
-
----
-
-## 이용 안내
-
-### 설치 방법
-
-설치 방법에 대한 자세한 설명은 [설치 가이드](./INSTALL.md)를 참고하세요.
 
 ---
 
