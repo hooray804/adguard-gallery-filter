@@ -113,8 +113,6 @@ daum.net##slot-ad-sa
 dcinside.com##li:has(> [href*='https://ads.dcinside.com/'])
 ddaily.co.kr##div.art_mid_ad
 ddaily.co.kr##div.wcms_banner
-ddaltube.com##+js(remove-attr, data-a, #dtube-player)
-ddaltube.com##.dtube-banner-grid, .vjs-video-ad-click-overlay, .player-banner-overlay > a.block
 digimonmasters.com##div.login_ads_btn
 diningcode.com##li:has(.PoiAdsSpacerList)
 dispatch.co.kr##article.page-post-font.page-post-article > div:has(iframe)
