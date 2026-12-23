@@ -112,8 +112,8 @@ daum.net##div.inner_article div.ad_sch
 daum.net##slot-ad-sa
 dcinside.com##.sph_ad_badge
 dcinside.com##li:has(> [href*='https://ads.dcinside.com/'])
-dcinside.com##+js(trusted-set-attr, #preSWord, placeholder, 검색어를 입력하세요.)
-dcinside.com#%#//scriptlet('trusted-set-attr', '#preSWord', 'placeholder', '검색어를 입력하세요.')
+dcinside.com##+js(trusted-set-attr, #preSWord, placeholder, 갤러리 & 통합검색)
+dcinside.com#%#//scriptlet('trusted-set-attr', '#preSWord', 'placeholder', '갤러리 & 통합검색')
 ddaily.co.kr##div.art_mid_ad
 ddaily.co.kr##div.wcms_banner
 digimonmasters.com##div.login_ads_btn
@@ -202,8 +202,8 @@ m.dcinside.com##.sp-ad
 m.dcinside.com##.survey
 m.dcinside.com##.view-btm-con
 m.dcinside.com##li:not(.notice):has(> .detail-top-lnk)
-m.dcinside.com##+js(trusted-set-attr, .ipt-sch.sp-ipt, placeholder, 검색어를 입력하세요.)
-m.dcinside.com#%#//scriptlet('trusted-set-attr', '.ipt-sch.sp-ipt', 'placeholder', '검색어를 입력하세요.')
+m.dcinside.com##+js(trusted-set-attr, .ipt-sch.sp-ipt, placeholder, 갤러리 & 통합검색)
+m.dcinside.com#%#//scriptlet('trusted-set-attr', '.ipt-sch.sp-ipt', 'placeholder', '갤러리 & 통합검색')
 m.fmkorea.com##div[style*='display:block !important;visibility:hidden;height']:style(min-height:0!important;max-height:0!important;)
 m.fmkorea.com##div[style*='display:inline-block !important;visibility:hidden']:style(min-height:0!important;max-height:0!important;)
 m.fmkorea.com#@#[class*='ad'][id^='AD']:not([class*='add']):not([id^='ADD'])
