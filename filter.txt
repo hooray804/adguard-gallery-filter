@@ -110,9 +110,9 @@ daum.net##[data-slot-type="AD_BRANDING_STATION"]
 daum.net##[data-slot-type="DAUM_AD"]
 daum.net##div.inner_article div.ad_sch
 daum.net##slot-ad-sa
-dcinside.com##.sph_ad_badge
+dcinside.com###preSWord:not([placeholder*='통합검색'])::placeholder:style(opacity: 0 !important;)
+dcinside.com##.sph_ad_badge, .sp-ad
 dcinside.com##li:has(> [href*='https://ads.dcinside.com/'])
-dcinside.com##+js(trusted-set-attr, #preSWord, placeholder, 갤러리 & 통합검색)
 dcinside.com#%#//scriptlet('trusted-set-attr', '#preSWord', 'placeholder', '갤러리 & 통합검색')
 ddaily.co.kr##div.art_mid_ad
 ddaily.co.kr##div.wcms_banner
@@ -197,12 +197,11 @@ m.10000recipe.com##li:has(div.rcp_list2022_new_cont > div:has-text(AD))
 m.anewsa.com##div[style*="width:300px"]
 m.bobaedream.co.kr##div.cyber-ad-wrapper
 m.bobaedream.co.kr##div[style$='height:50px;']
+m.dcinside.com##.ipt-sch.sp-ipt:not([placeholder*='통합검색'])::placeholder:style(opacity: 0 !important;)
 m.dcinside.com##.layer-bottom-popup:not(.alarm-bundle-ly)
-m.dcinside.com##.sp-ad
 m.dcinside.com##.survey
 m.dcinside.com##.view-btm-con
 m.dcinside.com##li:not(.notice):has(> .detail-top-lnk)
-m.dcinside.com##+js(trusted-set-attr, .ipt-sch.sp-ipt, placeholder, 갤러리 & 통합검색)
 m.dcinside.com#%#//scriptlet('trusted-set-attr', '.ipt-sch.sp-ipt', 'placeholder', '갤러리 & 통합검색')
 m.fmkorea.com##div[style*='display:block !important;visibility:hidden;height']:style(min-height:0!important;max-height:0!important;)
 m.fmkorea.com##div[style*='display:inline-block !important;visibility:hidden']:style(min-height:0!important;max-height:0!important;)
@@ -533,7 +532,9 @@ $@$link[rel="manifest"]
 @@||yes24.com^$stealth=dpi
 bbs.ruliweb.com##.right_side_wrapper.scrolled-down .hit_list:style(height: auto !important;)
 bbs.ruliweb.com##.right_side_wrapper.scrolled-down .right_best_list:style(height: auto !important;)
+dcinside.com#@%#//scriptlet('remove-attr', 'placeholder|data-ph-keyword', '#searchform input:has(+ .sph_ad_badge)')
 ktmmobile.com#@%#//scriptlet('set-constant', 'mainBottomBanner', 'noopFunc')
+m.dcinside.com#@$#.fld-sch .ipt-sch::placeholder { display: none !important; color: transparent !important; opacity: 0 !important; }
 m.fmkorea.com#@$?#*.bd.bd_mobile:not(:has(#bd_capture ~ #comment)):has(form[action="./"]:matches-css(height: auto)) { remove: true; }
 m.gmarket.co.kr#@#.ReactVirtualized__Grid__innerScrollContainer .box__banner-wrap > .box__banner--today
 m.gmarket.co.kr#@#.js-impressionable
