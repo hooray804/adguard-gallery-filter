@@ -240,7 +240,6 @@ musinsa.com##[href$="/main/musinsa/brand_ad"]
 nate.com###bottomAdRect
 nate.com##div.AdIbl
 nate.com##div.pageAd_top
-naver.com##.sa_empty_ad
 naver.com##[class^="Home_comp_feed_ad_"]
 news2day.co.kr##.article-ad-wrapper
 newspim.com##[style*="width:100%; height:250px; margin:10px"]
