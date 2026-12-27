@@ -244,7 +244,8 @@ naver.com##[class^="Home_comp_feed_ad_"]
 news2day.co.kr##.article-ad-wrapper
 newspim.com##[style*="width:100%; height:250px; margin:10px"]
 nongmin.com##div.news_txt > iframe[src*="awesomeclick.co.kr"]
-novelpia.com##.viewer-floating-banner-float
+novelpia.com##.novel_banner
+novelpia.com##div.no-drag.np > [href^='javascript:out_site_go(\'https://chatple.novelpia.com/content/']
 okky.kr##div.relative.mt-16:has(> div > div > div > a[target="_blank"][href^="https://ad.doubleclick.net"]):has(> footer.border-t.bg-background)
 orbi.kr##.label-banner
 orbi.kr##.listAd
@@ -460,6 +461,7 @@ $@$link[rel="manifest"]
 @@||adot.ai^$stealth=dpi
 @@||adtouch.
 @@||algumon.com^$stealth=push
+@@||apple*.$stealth
 @@||arca.live^$ghide
 @@||arca.live^$stealth=push
 @@||blog.kakaocdn.net*/img.gif
@@ -521,6 +523,7 @@ $@$link[rel="manifest"]
 @@||smlog.co.kr^$app=com.nhn.android.search
 @@||sofrano.com^$stealth=dpi
 @@||sooplive.com^$stealth=dpi|push
+@@||svrforum.com^$stealth=push
 @@||termeden.com^$stealth=dpi
 @@||ticket*.$stealth
 @@||toss*.$stealth=dpi
