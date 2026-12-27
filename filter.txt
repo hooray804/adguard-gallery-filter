@@ -244,7 +244,7 @@ naver.com##[class^="Home_comp_feed_ad_"]
 news2day.co.kr##.article-ad-wrapper
 newspim.com##[style*="width:100%; height:250px; margin:10px"]
 nongmin.com##div.news_txt > iframe[src*="awesomeclick.co.kr"]
-novelpia.com##.novel_banner
+novelpia.com##.novel_banner, .viewer-floating-banner-float
 novelpia.com##div.no-drag.np > [href^='javascript:out_site_go(\'https://chatple.novelpia.com/content/']
 okky.kr##div.relative.mt-16:has(> div > div > div > a[target="_blank"][href^="https://ad.doubleclick.net"]):has(> footer.border-t.bg-background)
 orbi.kr##.label-banner
@@ -449,11 +449,11 @@ $@$link[rel="manifest"]
 @@/^https?:\/\/(?:[a-z]+\.)*[a-z]*(?:pdf|phone|info|tech|monitor|office|text|style|issue|president)[a-z]*(?:\.[a-z]+)+(?:[\/?#]|$)/$stealth=dpi
 @@/^https?:\/\/(?:[a-z]+\.)*[a-z]*(?:savings|cruit|event|talent|energy|test|check|scan|jeju)[a-z]*(?:\.[a-z]+)+(?:[\/?#]|$)/$stealth=dpi
 @@/^https?:\/\/(?:[a-z]+\.)*[a-z]*(?:skype|bing|edge|note|weve|update|drv|ident|azure|xbox)[a-z]*(?:\.[a-z]+)+(?:[\/?#]|$)/$stealth=dpi
-@@/^https?:\/\/(?:[a-z]+\.)*[a-z]*(?:smart|vertif|cloud|remote|motor|mobility|think|fine|here)[a-z]*(?:\.[a-z]+)+(?:[\/?#]|$)/$stealth=dpi
+@@/^https?:\/\/(?:[a-z]+\.)*[a-z]*(?:smart|vertif|cloud|remote|motor|mobility|think|fine|here|music)[a-z]*(?:\.[a-z]+)+(?:[\/?#]|$)/$stealth=dpi
 @@/^https?:\/\/(?:[a-z]+\.)*[a-z]*(?:tele|news|pass|econom|biz|member|shop|mall|univ|mae)[a-z]*(?:\.[a-z]+)+(?:[\/?#]|$)/$stealth=dpi
 @@/^https?:\/\/(?:[a-z]+\.)*sk[a-z]*\.com(?:[\/?#]|$)/$stealth=dpi
 @@/^https?:\/\/(?:[a-z]+\.)*ssg[a-z]*\.com(?:[\/?#]|$)/$stealth=dpi
-@@/^https?:\/\/([a-z0-9-]+\.)*(inicis|kginicis|kcp|nicepay|nicepayments|tosspayments|toss|kakaopay|payco|danal|danalpay|mobilians|settlebank|hectofinancial|smartropay|eximbay|samsungpay|iamport|portone|niceid|checkplus|kmcert|mobile-ok|siren24|koscom|kftc|signgate|yessign|kisa|tsign|dcert|crosscert|cert|paypal|stripe|adyen|braintreegateway|checkout|squareup|klarna|alipay|alipayplus|unionpay|unionpayintl|visa|mastercard|jcb|cardinalcommerce|paddle)\.(com|net|io|co|kr|co\.kr|or\.kr|im|co\.jp)(:\d+)?(\/|\?|#|$)/$stealth=dpi
+@@/^https?:\/\/([a-z0-9-]+\.)*(inicis|kginicis|kcp|danal|mobilians|eximbay|iamport|portone|niceid|kmcert|mobile-ok|siren24|koscom|kftc|kisa|tsign|cert|stripe|adyen|braintreegateway|squareup|klarna|visa|jcb|cardinalcommerce|paddle)\.(com|net|io|co|kr|co\.kr|or\.kr|im|co\.jp)(:\d+)?(\/|\?|#|$)/$stealth=dpi
 @@||192.168.$stealth=dpi
 @@||ad-creative.pstatic.net^$app=com.nhn.android.search
 @@||ad-img.gmarket.com^$image,domain=m.gmarket.co.kr|auction.co.kr|www.gmarket.co.kr
