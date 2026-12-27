@@ -95,6 +95,7 @@ bobaedream.co.kr##div.content.community > div[style$="height:100px;"]:has([id^="
 boutique.chosun.com###bo_main_modalWrap
 buly.kr##.coupang_banner
 bunny-video.com##+js(set, TVP_CONFIG.banner, undefined)
+bunny-video.com##+js(set, TVP_CONFIG.promo, undefined)
 coinpan.com##li:has(> span.wgp_ad)
 coinpan.com##li:has(ins.adsbygoogle)
 coinpan.com##p > strong > span:has-text(AD):upward(p)
