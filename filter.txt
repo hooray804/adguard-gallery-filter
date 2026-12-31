@@ -304,7 +304,6 @@ tvseoul.kr##div[style*="width:360px"][style*="height:300px"]
 umrb.co.kr##ul.main_slider_area
 uppity.co.kr##.adrop-outer
 url.kr##div.hv2-ads
-veritas-a.com##article.grid.body > div.clearfix:has(.ad-template)
 wadiz.kr##[class^="MultiBoardAdBannerDisplay-"]
 welfarehello.com##[style^="--ad-frame-width-"]
 wellife.co.kr##button.btn_easy_login:has(img[src="https://cdn.wellife.co.kr/content/images/icon/ico_cellphone.svg"])
