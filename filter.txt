@@ -414,7 +414,6 @@ gmarket.co.kr##+js(set, mouseRightButtonDisabled, noopFunc)
 aagag.com#$#.la { position: absolute !important; left: -3000px !important; width: 60px !important; height: 20px !important; }
 avsee.is##+js(json-prune, adsEnabled, adsEnabled)
 cola16.app##+js(acis, decodeURIComponent, ABCDEFGHIJKLMNOPQRSTUVWXYZ)
-! damoang.net##+js(nostif, bait_hidden)
 gall.dcinside.com###gaejukimg
 k-hentai.org#%#//scriptlet('trusted-set-local-storage-item', 'antiAdBlockerTime', '$now$')
 koreatimes.com##+js(set, _adBlockAlertShown, true)
